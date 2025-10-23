@@ -1,0 +1,52 @@
+{
+  "name": "@modern-js/plugin-cache-revalidation",
+  "version": "1.0.0",
+  "description": "On-demand cache revalidation plugin for Modern.js",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js",
+      "require": "./lib/index.js"
+    },
+    "./runtime": {
+      "types": "./lib/runtime/hooks.d.ts",
+      "import": "./lib/runtime/hooks.js",
+      "require": "./lib/runtime/hooks.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest --config jest.config.js",
+    "lint": "eslint src --ext .ts,.tsx"
+  },
+  "dependencies": {
+    "@modern-js/core": "^2.0.0",
+    "uuid": "^13.0.0"
+  },
+  "optionalDependencies": {
+    "redis": "^4.7.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.0.0",
+    "express": "^4.18.2",
+    "jest": "^30.2.0",
+    "ts-jest": "^29.4.5",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0"
+  },
+  "keywords": [
+    "modern-js",
+    "cache",
+    "revalidation",
+    "on-demand",
+    "plugin"
+  ],
+  "license": "MIT"
+}
